@@ -1,0 +1,14 @@
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\bin\Debug\net9.0\Controle Clientes.exe
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\bin\Debug\net9.0\Controle Clientes.deps.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\bin\Debug\net9.0\Controle Clientes.runtimeconfig.json
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\bin\Debug\net9.0\Controle Clientes.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\bin\Debug\net9.0\Controle Clientes.pdb
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.AssemblyInfoInputs.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.AssemblyInfo.cs
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.csproj.CoreCompileInputs.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\refint\Controle Clientes.dll
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.pdb
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\Controle Clientes.genruntimeconfig.cache
+C:\Users\SALC\OneDrive\Área de Trabalho\Controle Clientes\obj\Debug\net9.0\ref\Controle Clientes.dll
